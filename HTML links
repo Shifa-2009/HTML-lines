@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>HTML lists</title>
+    </head>
+<body>
+    <ul>
+<li>pencil</li>
+<li>eraser</li>
+<li>sharpener</li>  
+<li>ruler</li>
+</ul>
+
+<ol>
+<li>Shifa</li>
+<li>Rayyan</li>
+<li>Tasmiya</li>
+<li>Khadija</li>
+
+</ol>
+</body>
+</html>
